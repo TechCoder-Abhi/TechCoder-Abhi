@@ -19,36 +19,36 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge all">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="15.780523255813954 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">198</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/4128</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="15.93606200048438 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">200</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/4129</text>
                                 </svg>
                                 <span class="title">All</span>
                             </div>
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge easy">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="33.26966292134831 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">99</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/979</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="33.640081799591 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">100</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/978</text>
                                 </svg>
                                 <span class="title">Easy</span>
                             </div>
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge medium">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="12.677344475394616 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">83</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/2154</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="12.824129930394431 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">84</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/2155</text>
                                 </svg>
                                 <span class="title">Medium</span>
                             </div>
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge hard">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="5.290452261306533 329"/>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="5.285140562248995 329"/>
                                     <text x="60" y="50" dominant-baseline="central">16</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/995</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/996</text>
                                 </svg>
                                 <span class="title">Hard</span>
                             </div>
@@ -63,15 +63,15 @@
                         Skills
                     </h2>
                     <div class="topics">
-                        <div class="label fundamental"><span class="dot">⬤</span> Array <span class="count">x111</span></div>
-                        <div class="label intermediate"><span class="dot">⬤</span> Math <span class="count">x52</span></div>
+                        <div class="label fundamental"><span class="dot">⬤</span> Array <span class="count">x112</span></div>
+                        <div class="label intermediate"><span class="dot">⬤</span> Math <span class="count">x53</span></div>
                         <div class="label fundamental"><span class="dot">⬤</span> String <span class="count">x48</span></div>
-                        <div class="label intermediate"><span class="dot">⬤</span> Hash Table <span class="count">x44</span></div>
-                        <div class="label advanced"><span class="dot">⬤</span> Dynamic Programming <span class="count">x27</span></div>
-                        <div class="label fundamental"><span class="dot">⬤</span> Sorting <span class="count">x24</span></div>
+                        <div class="label intermediate"><span class="dot">⬤</span> Hash Table <span class="count">x45</span></div>
+                        <div class="label advanced"><span class="dot">⬤</span> Dynamic Programming <span class="count">x28</span></div>
+                        <div class="label fundamental"><span class="dot">⬤</span> Sorting <span class="count">x25</span></div>
+                        <div class="label fundamental"><span class="dot">⬤</span> Two Pointers <span class="count">x22</span></div>
                         <div class="label intermediate"><span class="dot">⬤</span> Greedy <span class="count">x21</span></div>
-                        <div class="label fundamental"><span class="dot">⬤</span> Two Pointers <span class="count">x21</span></div>
-                        <div class="label intermediate"><span class="dot">⬤</span> Binary Search <span class="count">x20</span></div>
+                        <div class="label intermediate"><span class="dot">⬤</span> Binary Search <span class="count">x21</span></div>
                         <div class="label fundamental"><span class="dot">⬤</span> Stack <span class="count">x18</span></div>
                     </div>
                 </section>
@@ -87,7 +87,7 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">Ugly Number III</div>
+                            <div class="title">Intersection of Two Arrays</div>
                             <div class="date">1 Dec 2026</div>
                         </div>
                     </div>
@@ -96,8 +96,8 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">Sqrt(x)</div>
-                            <div class="date">28 Nov 2026</div>
+                            <div class="title">Climbing Stairs</div>
+                            <div class="date">1 Dec 2026</div>
                         </div>
                     </div>
                 </section>
